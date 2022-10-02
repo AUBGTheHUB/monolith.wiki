@@ -21,4 +21,4 @@ git checkout -b "#40-updating-something" # if issue we are working on is with id
 Pull Requests are to be opened towards the master branch. 
 They should reference the issue they've been created for in the beginning of their title:
 
-
+<img src="https://i.ibb.co/ZKSyvWF/image.png"/>
