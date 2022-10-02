@@ -24,4 +24,4 @@ They should reference the issue they've been created for in the beginning of the
 <img src="https://i.ibb.co/ZKSyvWF/image.png"/>
   
 
-A short description to be added explaining the issue and the solution (preferably better than the one displayed in the image :laughing: )
+* A short description to be added explaining the issue and the solution (preferably better than the one displayed in the image :laughing: )
