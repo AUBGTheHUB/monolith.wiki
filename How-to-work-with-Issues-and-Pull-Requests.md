@@ -22,3 +22,5 @@ Pull Requests are to be opened towards the master branch.
 They should reference the issue they've been created for in the beginning of their title:
 
 <img src="https://i.ibb.co/ZKSyvWF/image.png"/>
+
+A short description to be added explaining the issue and the solution (preferably better than the one on the image :laughing: )
