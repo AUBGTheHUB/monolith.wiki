@@ -3,7 +3,7 @@ Please note that each branch that is being worked on, should be updated from tim
 
 How to update your branch?
 1. Go to master branch and make sure that you have the latest changes there --> commands: git checkout master (enter, then) git pull 
-2. Go to the branch you are working on --> command: git checkout <branch name> 
+2. Go to the branch you are working on --> command: git checkout < branch name > 
 3. Merge master into your branch --> command: git merge master [In this step make sure that you don't have any merge conflicts. If you have merge conflicts make sure to resolve them in merge editor]
 4. Pushing the code to the remote after you are done resolving merge conflicts (if any)--> command: git push
 
